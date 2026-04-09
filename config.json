@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Germany Server 🇩🇪",
+    "type": "vmess",
+    "config": "vmess://example123",
+    "status": "active"
+  },
+  {
+    "name": "France Server 🇫🇷",
+    "type": "vless",
+    "config": "vless://example456",
+    "status": "active"
+  },
+  {
+    "name": "Backup Server",
+    "type": "vless",
+    "config": "vless://example789",
+    "status": "disabled"
+  }
+]

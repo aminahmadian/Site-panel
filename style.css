@@ -1,0 +1,90 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  background: #0b1120;
+  color: #e5e7eb;
+}
+
+.header {
+  text-align: center;
+  padding: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.card {
+  background: #111827;
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.title {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.type {
+  font-size: 14px;
+  color: #9ca3af;
+}
+
+.buttons {
+  margin-top: 15px;
+  display: flex;
+  gap: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.copy {
+  background: #22c55e;
+}
+
+.copy:hover {
+  background: #16a34a;
+}
+
+.qr {
+  background: #3b82f6;
+}
+
+.qr:hover {
+  background: #2563eb;
+}
+
+.status {
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+.active {
+  color: #22c55e;
+}
+
+.disabled {
+  color: #ef4444;
+}
+
+.qr-box {
+  margin-top: 15px;
+  display: none;
+  justify-content: center;
+}
